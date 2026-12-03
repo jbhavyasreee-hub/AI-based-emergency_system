@@ -256,7 +256,7 @@ Possible future enhancements include:
 
 ## 👩‍💻 Author
 
-**Jhansi Houdekari**
+**Jinka BhavyaSree**
 
 AI / Computer Vision Project
 
